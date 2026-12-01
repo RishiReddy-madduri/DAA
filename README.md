@@ -74,3 +74,27 @@ Prim’s Algorithm is a greedy algorithm used to find the Minimum Spanning Tree 
 
 conclusion:
 Prim’s Algorithm efficiently finds the Minimum Spanning Tree of a connected, weighted graph. It selects the minimum-cost edge at each step while avoiding cycles and connects all vertices with minimum total weight. The Python implementation demonstrates how user input can be used to construct the graph and generate the MST. Overall, Prim’s Algorithm is a useful and simple technique for solving network and graph optimization problems.
+
+practical-10
+
+Summary:
+Kruskal's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph. It selects edges in increasing order of weight and adds them without forming cycles. It continues until all vertices are connected with minimum total cost.
+
+Conclusion:
+Kruskal's Algorithm is an efficient method for finding the Minimum Spanning Tree. It helps connect all vertices with the minimum possible cost without creating cycles. It is widely used in network design, road construction, and communication systems.
+
+practical-11
+
+Summary:
+Floyd-Warshall Algorithm is a dynamic programming algorithm used to find the shortest paths between all pairs of vertices in a weighted graph. It checks all possible intermediate vertices and updates the shortest distances between every pair of vertices. It can handle both positive and negative edge weights, but it does not support negative weight cycles.
+
+Conclusion:
+Floyd-Warshall Algorithm is an efficient method for finding shortest paths between all pairs of vertices in a graph. It is useful in network routing, transportation systems, and pathfinding applications.
+
+practical-12
+
+Summary:
+The Travelling Salesman Problem (TSP) is an optimization problem in which a salesman must visit every city exactly once and return to the starting city. The main objective is to find the shortest possible route with minimum total travel cost or distance.
+
+Conclusion:
+The Travelling Salesman Problem is an important optimization problem used to find the shortest and most efficient route. It is widely used in transportation, delivery services, logistics, and route planning to reduce travel time and cost.
